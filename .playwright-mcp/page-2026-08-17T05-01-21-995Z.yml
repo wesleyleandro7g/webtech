@@ -1,0 +1,363 @@
+- generic [active] [ref=f18e1]:
+  - banner:
+    - generic [ref=f18e2]:
+      - link [ref=f18e3] [cursor=pointer]:
+        - /url: "#"
+        - img "WebTech Tecnologia" [ref=f18e4]
+      - navigation "Principal" [ref=f18e5]:
+        - link "01 Início" [ref=f18e6] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f18e7]: "01"
+          - text: Início
+        - link "02 Serviços" [ref=f18e8] [cursor=pointer]:
+          - /url: "#recursos"
+          - generic [ref=f18e9]: "02"
+          - text: Serviços
+        - link "03 Sobre" [ref=f18e10] [cursor=pointer]:
+          - /url: "#sobre"
+          - generic [ref=f18e11]: "03"
+          - text: Sobre
+        - link "04 Planos" [ref=f18e12] [cursor=pointer]:
+          - /url: "#planos"
+          - generic [ref=f18e13]: "04"
+          - text: Planos
+        - link "05 Contato" [ref=f18e14] [cursor=pointer]:
+          - /url: "#contato"
+          - generic [ref=f18e15]: "05"
+          - text: Contato
+        - link "Solicitar Orçamento" [ref=f18e16] [cursor=pointer]:
+          - /url: https://wa.me/5538998591036?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20com%20a%20WebTech%20Tecnologia!
+      - generic [ref=f18e17]:
+        - button "Alternar tema" [ref=f18e18] [cursor=pointer]
+        - button "Abrir menu" [ref=f18e21] [cursor=pointer]
+  - main [ref=f18e25]:
+    - generic [ref=f18e26]:
+      - generic [ref=f18e27]:
+        - generic [ref=f18e28]:
+          - generic [ref=f18e29]:
+            - generic [ref=f18e30]: Sistema online
+            - generic [ref=f18e32]: Montes Claros · MG
+            - generic [ref=f18e33]: Atendimento rápido
+          - heading "Infraestrutura técnica para a suaempresa evoluir" [level=1] [ref=f18e34]
+          - paragraph [ref=f18e35]: Automação fiscal e comercial, Certificado Digital A1 e hardware de alta performance — um parceiro de TI para regularizar, acelerar e equipar o seu negócio.
+          - generic [ref=f18e36]:
+            - link "Falar no WhatsApp" [ref=f18e37] [cursor=pointer]:
+              - /url: https://wa.me/5538998591036?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20com%20a%20WebTech%20Tecnologia!
+            - link "Ver módulos" [ref=f18e41] [cursor=pointer]:
+              - /url: "#planos"
+          - generic [ref=f18e43]:
+            - generic [ref=f18e44]:
+              - term [ref=f18e45]: Clientes
+              - definition [ref=f18e46]: "+500"
+            - generic [ref=f18e47]:
+              - term [ref=f18e48]: Cidades
+              - definition [ref=f18e49]: 15+
+            - generic [ref=f18e50]:
+              - term [ref=f18e51]: Operação
+              - definition [ref=f18e52]: 5 anos
+        - generic [ref=f18e54]:
+          - generic [ref=f18e55]: Stack WebTech
+          - generic [ref=f18e56]: 3 frentes
+          - generic [ref=f18e58]:
+            - generic [ref=f18e60]:
+              - generic [ref=f18e66]:
+                - generic [ref=f18e67]: 01 — PDV
+                - heading "Sistema de Automação" [level=3] [ref=f18e68]
+              - paragraph [ref=f18e69]: Caixa, estoque, financeiro e emissão fiscal integrada à SEFAZ.
+              - generic [ref=f18e70]:
+                - emphasis [ref=f18e75]: PDV · Caixa
+                - generic [ref=f18e76]:
+                  - generic [ref=f18e77]:
+                    - generic [ref=f18e78]:
+                      - generic [ref=f18e79]: NF-e 004821
+                      - strong [ref=f18e80]: R$ 189,90
+                    - generic [ref=f18e81]:
+                      - generic [ref=f18e82]: NFC-e 1203
+                      - strong [ref=f18e83]: R$ 42,50
+                    - generic [ref=f18e84]:
+                      - generic [ref=f18e85]: Estoque SKU-88
+                      - strong [ref=f18e86]: 124 un
+                  - generic [ref=f18e87]:
+                    - generic [ref=f18e88]: Total do dia
+                    - strong [ref=f18e89]: R$ 12.480
+              - list [ref=f18e90]:
+                - listitem [ref=f18e91]: NF-e · NFC-e · NFS-e
+                - listitem [ref=f18e93]: Estoque e financeiro
+                - listitem [ref=f18e95]: PDV fiscal
+            - tablist "Pilares do stack WebTech" [ref=f18e97]:
+              - tab "01 PDV" [selected] [ref=f18e98] [cursor=pointer]:
+                - generic [ref=f18e99]: "01"
+                - generic [ref=f18e100]: PDV
+              - tab "02 A1" [ref=f18e101] [cursor=pointer]:
+                - generic [ref=f18e102]: "02"
+                - generic [ref=f18e103]: A1
+              - tab "03 Hardware" [ref=f18e104] [cursor=pointer]:
+                - generic [ref=f18e105]: "03"
+                - generic [ref=f18e106]: Hardware
+      - generic [ref=f18e108]:
+        - generic [ref=f18e109]: Automação comercial
+        - generic [ref=f18e111]: NF-e / NFC-e / NFS-e
+        - generic [ref=f18e113]: Certificado Digital A1
+        - generic [ref=f18e115]: Integração SEFAZ
+        - generic [ref=f18e117]: Hardware sob medida
+        - generic [ref=f18e119]: PDV fiscal
+        - generic [ref=f18e121]: Montes Claros · MG
+        - generic [ref=f18e123]: Suporte técnico
+        - generic [ref=f18e125]: Automação comercial
+        - generic [ref=f18e127]: NF-e / NFC-e / NFS-e
+        - generic [ref=f18e129]: Certificado Digital A1
+        - generic [ref=f18e131]: Integração SEFAZ
+        - generic [ref=f18e133]: Hardware sob medida
+        - generic [ref=f18e135]: PDV fiscal
+        - generic [ref=f18e137]: Montes Claros · MG
+        - generic [ref=f18e139]: Suporte técnico
+    - generic [ref=f18e142]:
+      - generic [ref=f18e143]:
+        - generic [ref=f18e144]: 02 — Serviços
+        - heading "Três frentes. Um stack para operar sem atrito" [level=2] [ref=f18e145]
+        - paragraph [ref=f18e146]: Sistemas, certificação e hardware no mesmo time — da nota fiscal ao servidor do caixa.
+      - generic [ref=f18e147]:
+        - article [ref=f18e148]:
+          - generic [ref=f18e149]:
+            - generic [ref=f18e150]: "01"
+            - generic [ref=f18e151]: Mais procurado
+          - heading "Sistema de Automação" [level=3] [ref=f18e156]
+          - paragraph [ref=f18e157]: "Gestão comercial de ponta a ponta: caixa, estoque, financeiro e emissão fiscal integrada à SEFAZ."
+          - list [ref=f18e158]:
+            - listitem [ref=f18e159]: Emissão de NF-e, NFC-e e NFS-e
+            - listitem [ref=f18e161]: Controle de estoque inteligente
+            - listitem [ref=f18e163]: Financeiro completo e integrado
+            - listitem [ref=f18e165]: Clientes, fornecedores e relatórios
+          - link "Ver planos do sistema" [ref=f18e167] [cursor=pointer]:
+            - /url: "#planos"
+        - article [ref=f18e168]:
+          - generic [ref=f18e169]: "02"
+          - heading "Certificado Digital A1" [level=3] [ref=f18e175]
+          - paragraph [ref=f18e176]: Assinatura digital e emissão de notas sem burocracia, com instalação assistida.
+          - list [ref=f18e177]:
+            - listitem [ref=f18e178]: Emissão e validação rápida
+            - listitem [ref=f18e180]: Instalação e suporte incluso
+            - listitem [ref=f18e182]: Renovação sem complicação
+        - article [ref=f18e184]:
+          - generic [ref=f18e185]: "03"
+          - heading "Consultoria e Hardware" [level=3] [ref=f18e192]
+          - paragraph [ref=f18e193]: Estações e servidores montados sob medida para o ritmo da sua operação.
+          - list [ref=f18e194]:
+            - listitem [ref=f18e195]: Montagem de PCs e servidores
+            - listitem [ref=f18e197]: Upgrade e manutenção preventiva
+            - listitem [ref=f18e199]: Equipamentos para escritório e PDV
+        - link "Próximo passo Não sabe por onde começar? Fale com um técnico e monte o stack certo para o seu porte." [ref=f18e201] [cursor=pointer]:
+          - /url: "#contato"
+          - generic [ref=f18e202]: Próximo passo
+          - strong [ref=f18e203]: Não sabe por onde começar?
+          - generic [ref=f18e204]: Fale com um técnico e monte o stack certo para o seu porte.
+    - generic [ref=f18e206]:
+      - generic [ref=f18e207]:
+        - generic [ref=f18e208]: 03 — Quem somos
+        - heading "Inovação e confiança para impulsionar o negócio" [level=2] [ref=f18e209]
+        - paragraph [ref=f18e210]:
+          - text: A
+          - strong [ref=f18e211]: WebTech Tecnologia
+          - text: nasceu para simplificar a gestão empresarial. Atuamos como parceiros estratégicos — automação, segurança digital e infraestrutura de hardware no mesmo time.
+      - generic [ref=f18e212]:
+        - generic [ref=f18e213]:
+          - generic [ref=f18e214]: 5+
+          - generic [ref=f18e215]: Anos de operação
+        - generic [ref=f18e216]:
+          - generic [ref=f18e217]: 500+
+          - generic [ref=f18e218]: Clientes ativos
+        - generic [ref=f18e219]:
+          - generic [ref=f18e220]: 15+
+          - generic [ref=f18e221]: Cidades atendidas
+      - generic [ref=f18e222]:
+        - article [ref=f18e223]:
+          - heading "Missão" [level=3] [ref=f18e228]
+          - paragraph [ref=f18e229]: Prover soluções que otimizem processos, aumentem a eficiência operacional e acelerem o crescimento dos clientes.
+        - article [ref=f18e230]:
+          - heading "Visão" [level=3] [ref=f18e235]
+          - paragraph [ref=f18e236]: Ser a referência regional em automação comercial — suporte, inovação contínua e foco no cliente.
+        - article [ref=f18e237]:
+          - heading "Valores" [level=3] [ref=f18e241]
+          - paragraph [ref=f18e242]: Compromisso, ética, transparência, inovação, agilidade e excelência técnica em cada entrega.
+    - generic [ref=f18e244]:
+      - generic [ref=f18e245]:
+        - generic [ref=f18e246]: 04 — Planos
+        - heading "Monte o módulo fiscal e comercial da sua operação" [level=2] [ref=f18e247]
+        - paragraph [ref=f18e248]: Do MEI ao médio porte — o mesmo sistema, profundidade diferente.
+      - generic [ref=f18e249]:
+        - article [ref=f18e250]:
+          - generic [ref=f18e251]:
+            - generic [ref=f18e252]: 02 · Recomendado
+            - generic [ref=f18e253]: Mais completo
+          - heading "Fiscal / ADM" [level=3] [ref=f18e254]
+          - paragraph [ref=f18e255]: Frente fiscal, retaguarda administrativa e financeiro no mesmo pacote.
+          - list [ref=f18e256]:
+            - listitem [ref=f18e257]: PDV Standard (caixa fiscal)
+            - listitem [ref=f18e259]: PDV Simples (caixa administrativo)
+            - listitem [ref=f18e261]: Emissão de NF-e + NFC-e
+            - listitem [ref=f18e263]: Integração com a SEFAZ
+            - listitem [ref=f18e265]: Contas a pagar e a receber
+            - listitem [ref=f18e267]: Relatórios fiscais e financeiros
+            - listitem [ref=f18e269]: Backup automático + suporte prioritário
+          - link "Contratar plano" [ref=f18e271] [cursor=pointer]:
+            - /url: "#contato"
+        - article [ref=f18e272]:
+          - generic [ref=f18e273]: "01"
+          - heading "MEI" [level=3] [ref=f18e274]
+          - paragraph [ref=f18e275]: Controle simples para quem está começando.
+          - list [ref=f18e276]:
+            - listitem [ref=f18e277]: PDV Simples
+            - listitem [ref=f18e279]: Cadastro de produtos e clientes
+            - listitem [ref=f18e281]: Contas a pagar
+            - listitem [ref=f18e283]: Relatórios financeiros
+            - listitem [ref=f18e285]: Backup + suporte padrão
+          - link "Solicitar plano" [ref=f18e287] [cursor=pointer]:
+            - /url: "#contato"
+        - article [ref=f18e288]:
+          - generic [ref=f18e289]: "03"
+          - heading "Fiscal" [level=3] [ref=f18e290]
+          - paragraph [ref=f18e291]: Emissão robusta para quem precisa de nota no balcão.
+          - list [ref=f18e292]:
+            - listitem [ref=f18e293]: PDV Standard
+            - listitem [ref=f18e295]: NF-e + NFC-e
+            - listitem [ref=f18e297]: Integração SEFAZ
+            - listitem [ref=f18e299]: Relatórios fiscais
+            - listitem [ref=f18e301]: Backup + suporte padrão
+          - link "Solicitar plano" [ref=f18e303] [cursor=pointer]:
+            - /url: "#contato"
+      - generic [ref=f18e305]:
+        - generic [ref=f18e306]: Comparador de módulos
+        - generic [ref=f18e312]:
+          - tablist "Selecionar plano" [ref=f18e313]:
+            - tab "MEI" [selected] [ref=f18e314] [cursor=pointer]
+            - tab "Fiscal" [ref=f18e315] [cursor=pointer]
+            - tab "Fiscal / ADM" [ref=f18e316] [cursor=pointer]
+          - generic [ref=f18e317]:
+            - generic [ref=f18e318]:
+              - generic [ref=f18e319]:
+                - generic [ref=f18e320]: PDV Simples
+                - generic [ref=f18e321]: Caixa interno, orçamentos e controle manual
+              - generic [ref=f18e322]:
+                - checkbox [checked] [disabled]
+            - generic [ref=f18e324]:
+              - generic [ref=f18e325]:
+                - generic [ref=f18e326]: PDV Standard
+                - generic [ref=f18e327]: Caixa homologado para emissão fiscal no balcão
+              - generic [ref=f18e328]:
+                - checkbox [disabled]
+            - generic [ref=f18e330]:
+              - generic [ref=f18e331]:
+                - generic [ref=f18e332]: NF-e / NFC-e
+                - generic [ref=f18e333]: Notas eletrônicas de produto e consumidor
+              - generic [ref=f18e334]:
+                - checkbox [disabled]
+            - generic [ref=f18e336]:
+              - generic [ref=f18e337]:
+                - generic [ref=f18e338]: SEFAZ
+                - generic [ref=f18e339]: Transmissão em tempo real dos dados fiscais
+              - generic [ref=f18e340]:
+                - checkbox [disabled]
+            - generic [ref=f18e342]:
+              - generic [ref=f18e343]:
+                - generic [ref=f18e344]: Contas a pagar
+                - generic [ref=f18e345]: Despesas, consumo e vencimentos
+              - generic [ref=f18e346]:
+                - checkbox [checked] [disabled]
+            - generic [ref=f18e348]:
+              - generic [ref=f18e349]:
+                - generic [ref=f18e350]: Contas a receber
+                - generic [ref=f18e351]: Prazo, cartões, carnês e inadimplência
+              - generic [ref=f18e352]:
+                - checkbox [disabled]
+          - generic [ref=f18e354]:
+            - text: "Foco do plano:"
+            - strong [ref=f18e355]: Gestão de vendas internas e controle financeiro essencial para microempreendedores
+    - generic [ref=f18e358]:
+      - generic [ref=f18e361]:
+        - generic [ref=f18e362]: 05 — Contato
+        - heading "Solicitar orçamento" [level=3] [ref=f18e363]
+        - paragraph [ref=f18e364]: O time técnico responde em até 24h úteis.
+        - generic [ref=f18e365]:
+          - generic [ref=f18e366]: Nome completo *
+          - textbox "Nome completo *" [ref=f18e367]:
+            - /placeholder: Digite seu nome
+        - generic [ref=f18e368]:
+          - generic [ref=f18e369]: E-mail corporativo *
+          - textbox "E-mail corporativo *" [ref=f18e370]:
+            - /placeholder: nome@empresa.com
+        - generic [ref=f18e371]:
+          - generic [ref=f18e372]:
+            - generic [ref=f18e373]: Telefone / WhatsApp *
+            - textbox "Telefone / WhatsApp *" [ref=f18e374]:
+              - /placeholder: (00) 00000-0000
+          - generic [ref=f18e375]:
+            - generic [ref=f18e376]: Nome da empresa
+            - textbox "Nome da empresa" [ref=f18e377]:
+              - /placeholder: Sua Empresa Ltda
+        - generic [ref=f18e378]:
+          - generic [ref=f18e379]: Mensagem / necessidades *
+          - textbox "Mensagem / necessidades *" [ref=f18e380]:
+            - /placeholder: Fale um pouco sobre o que você precisa...
+        - button "Enviar briefing" [ref=f18e381] [cursor=pointer]
+      - generic [ref=f18e385]:
+        - heading "Vamos planejar a sua transformação digital" [level=2] [ref=f18e386]
+        - paragraph [ref=f18e387]: Orçamento, dúvida técnica ou consultoria — escolha o canal. O WhatsApp é o caminho mais rápido.
+        - list [ref=f18e388]:
+          - listitem [ref=f18e389]:
+            - link "WhatsApp (38) 9 9859-1036" [ref=f18e390] [cursor=pointer]:
+              - /url: https://wa.me/5538998591036
+              - generic [ref=f18e394]:
+                - generic [ref=f18e395]: WhatsApp
+                - generic [ref=f18e396]: (38) 9 9859-1036
+          - listitem [ref=f18e397]:
+            - link "E-mail contato@webtechtecnologia.com.br" [ref=f18e398] [cursor=pointer]:
+              - /url: mailto:contato@webtechtecnologia.com.br
+              - generic [ref=f18e403]:
+                - generic [ref=f18e404]: E-mail
+                - generic [ref=f18e405]: contato@webtechtecnologia.com.br
+          - listitem [ref=f18e406]:
+            - link "Instagram @webtechtecnologia" [ref=f18e407] [cursor=pointer]:
+              - /url: https://instagram.com/webtechtecnologia
+              - generic [ref=f18e411]:
+                - generic [ref=f18e412]: Instagram
+                - generic [ref=f18e413]: "@webtechtecnologia"
+          - listitem [ref=f18e414]:
+            - generic [ref=f18e420]:
+              - generic [ref=f18e421]: Base
+              - generic [ref=f18e422]: Montes Claros — MG
+  - contentinfo [ref=f18e423]:
+    - generic [ref=f18e424]:
+      - generic [ref=f18e425]:
+        - link [ref=f18e426] [cursor=pointer]:
+          - /url: "#"
+          - img "WebTech Tecnologia" [ref=f18e427]
+        - paragraph [ref=f18e428]: Automação comercial, certificados digitais e TI sob medida para o crescimento do seu negócio.
+        - link "Instagram da WebTech" [ref=f18e429] [cursor=pointer]:
+          - /url: https://instagram.com/webtechtecnologia
+      - navigation "Navegação do rodapé" [ref=f18e432]:
+        - heading "Navegação" [level=4] [ref=f18e433]
+        - link "Início" [ref=f18e434] [cursor=pointer]:
+          - /url: "#"
+        - link "Serviços" [ref=f18e435] [cursor=pointer]:
+          - /url: "#recursos"
+        - link "Sobre" [ref=f18e436] [cursor=pointer]:
+          - /url: "#sobre"
+        - link "Planos" [ref=f18e437] [cursor=pointer]:
+          - /url: "#planos"
+        - link "Contato" [ref=f18e438] [cursor=pointer]:
+          - /url: "#contato"
+      - generic [ref=f18e439]:
+        - heading "Canal direto" [level=4] [ref=f18e440]
+        - link "(38) 9 9859-1036" [ref=f18e441] [cursor=pointer]:
+          - /url: https://wa.me/5538998591036
+        - link "contato@webtechtecnologia.com.br" [ref=f18e442] [cursor=pointer]:
+          - /url: mailto:contato@webtechtecnologia.com.br
+        - generic [ref=f18e443]: Montes Claros — MG
+    - generic [ref=f18e445]:
+      - paragraph [ref=f18e446]: © 2026 WebTech Tecnologia. Todos os direitos reservados.
+      - paragraph [ref=f18e447]:
+        - text: Desenvolvido por
+        - link "Wesley Leandro" [ref=f18e448] [cursor=pointer]:
+          - /url: https://wesleyleandro.com/en
+  - link "Fale conosco no WhatsApp" [ref=f18e449] [cursor=pointer]:
+    - /url: https://wa.me/5538998591036?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20soluções%20da%20WebTech%20Tecnologia.

@@ -1,0 +1,4 @@
+[     350ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/client--C8cioMw.js?v=9bc0ff52:14391
+[ 1290136ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4321/src/components/ChatSimulator.tsx?t=1786942453805:0
+[ 1290136ms] [ERROR] [vite] Failed to reload /src/components/ChatSimulator.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:4321/@vite/client:524
+[ 1292009ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:4321/node_modules/.vite/deps/client--C8cioMw.js?v=9bc0ff52:14391

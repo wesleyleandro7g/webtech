@@ -1,0 +1,334 @@
+---
+import TechGrid from './TechGrid.astro';
+---
+
+<section id="contato" class="contact-section">
+  <TechGrid type="waves" opacity={0.12} color="var(--color-primary)" animate={true} />
+  <div class="glow-effect contact-glow"></div>
+
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-form-panel reveal-on-scroll">
+        <div class="form-container-card glass-card tech-corners" id="formContainerCard">
+          <form class="contact-form" id="contactForm">
+            <span class="section-index">05 — Contato</span>
+            <h3>Solicitar orçamento</h3>
+            <p class="form-subtitle">O time técnico responde em até 24h úteis.</p>
+
+            <div class="form-group">
+              <label for="formNome">Nome completo *</label>
+              <input type="text" id="formNome" name="nome" placeholder="Digite seu nome" required />
+            </div>
+
+            <div class="form-group">
+              <label for="formEmail">E-mail corporativo *</label>
+              <input type="email" id="formEmail" name="email" placeholder="nome@empresa.com" required />
+            </div>
+
+            <div class="form-row-inputs">
+              <div class="form-group">
+                <label for="formTelefone">Telefone / WhatsApp *</label>
+                <input type="tel" id="formTelefone" name="telefone" placeholder="(00) 00000-0000" required />
+              </div>
+              <div class="form-group">
+                <label for="formEmpresa">Nome da empresa</label>
+                <input type="text" id="formEmpresa" name="empresa" placeholder="Sua Empresa Ltda" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="formMensagem">Mensagem / necessidades *</label>
+              <textarea id="formMensagem" name="mensagem" rows="4" placeholder="Fale um pouco sobre o que você precisa..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary form-submit-btn">
+              <span>Enviar briefing</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.03a.5.5 0 0 1 .54.116z"/>
+              </svg>
+            </button>
+          </form>
+
+          <div class="form-success-state" id="formSuccessState">
+            <div class="success-icon-box" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+              </svg>
+            </div>
+            <h3>Briefing recebido</h3>
+            <p>
+              Obrigado, <strong id="successUser">Cliente</strong>. Suas informações chegaram na central de atendimento.
+            </p>
+            <p class="success-sub">Retorno em menos de 24 horas úteis.</p>
+            <button class="btn-secondary" id="btnResetForm" type="button">Nova mensagem</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-info-panel reveal-on-scroll">
+        <h2>Vamos planejar a sua <span class="text-gradient">transformação digital</span></h2>
+        <p class="contact-lead">
+          Orçamento, dúvida técnica ou consultoria — escolha o canal. O WhatsApp é o caminho mais rápido.
+        </p>
+
+        <ul class="channel-list">
+          <li>
+            <a href="https://wa.me/5538992130170" target="_blank" rel="noopener noreferrer" class="channel-row glass-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.948h.008c4.368 0 7.927-3.559 7.931-7.928a7.9 7.9 0 0 0-2.332-5.593z"/></svg>
+              </span>
+              <span>
+                <span class="label">WhatsApp</span>
+                <span class="value">(38) 9 9213-0170</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:webtechport7@gmail.com" class="channel-row glass-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+              </span>
+              <span>
+                <span class="label">E-mail</span>
+                <span class="value">webtechport7@gmail.com</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/webtech.port/" target="_blank" rel="noopener noreferrer" class="channel-row glass-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0z"/></svg>
+              </span>
+              <span>
+                <span class="label">Instagram</span>
+                <span class="value">@webtech.port</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <div class="channel-row glass-card static">
+              <span class="icon-box" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>
+                <span class="label">Base</span>
+                <span class="value">Porteirinha — MG</span>
+              </span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact-section {
+    background: var(--color-bg-alt);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .contact-glow {
+    top: -8%;
+    left: 18%;
+    width: 480px;
+    height: 480px;
+    opacity: 0.14;
+    background: radial-gradient(circle, rgba(0, 185, 213, 0.22) 0%, rgba(38, 51, 104, 0.1) 55%, transparent 100%);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .contact-info-panel h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin-bottom: 16px;
+  }
+
+  .contact-lead {
+    font-size: 1.05rem;
+    margin-bottom: 28px;
+  }
+
+  .channel-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .channel-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 18px;
+    border-radius: var(--radius-lg);
+    transition: border-color var(--transition-fast), transform var(--transition-fast);
+  }
+
+  .channel-row:hover {
+    border-color: var(--color-secondary);
+    transform: translateY(-2px);
+  }
+
+  .channel-row.static {
+    cursor: default;
+  }
+
+  .channel-row.static:hover {
+    border-color: var(--color-glass-border);
+  }
+
+  .channel-row .label {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: var(--color-text-muted);
+    margin-bottom: 2px;
+  }
+
+  .channel-row .value {
+    display: block;
+    font-weight: 650;
+    color: var(--color-heading);
+    font-size: 0.98rem;
+  }
+
+  .form-container-card {
+    padding: 36px;
+    box-shadow: 0 30px 60px -18px var(--color-shadow);
+    border-radius: var(--radius-xl);
+  }
+
+  .contact-form h3 {
+    font-size: 1.7rem;
+    margin-bottom: 6px;
+  }
+
+  .form-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 26px;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .form-row-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .form-group label {
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--color-heading);
+  }
+
+  .form-group input,
+  .form-group textarea {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--color-heading);
+    outline: none;
+    width: 100%;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+  }
+
+  html[data-theme="light"] .form-group input,
+  html[data-theme="light"] .form-group textarea {
+    background: rgba(38, 51, 104, 0.03);
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus {
+    border-color: var(--color-secondary);
+    background: rgba(0, 185, 213, 0.04);
+    box-shadow: 0 0 0 4px rgba(0, 185, 213, 0.12);
+  }
+
+  .form-submit-btn {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .form-success-state {
+    text-align: center;
+    padding: 36px 8px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-success-state.is-visible {
+    display: flex;
+  }
+
+  .success-icon-box {
+    color: var(--color-success);
+    margin-bottom: 18px;
+  }
+
+  .form-success-state h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+  }
+
+  .form-success-state p {
+    max-width: 380px;
+    margin-bottom: 12px;
+  }
+
+  .success-sub {
+    font-size: 0.86rem;
+    margin-bottom: 24px !important;
+  }
+
+  @media (max-width: 991px) {
+    .contact-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 576px) {
+    .form-row-inputs { grid-template-columns: 1fr; }
+    .form-container-card { padding: 24px 18px; }
+  }
+</style>
+
+<script>
+  const contactForm = document.getElementById('contactForm') as HTMLFormElement;
+  const formSuccessState = document.getElementById('formSuccessState');
+  const successUser = document.getElementById('successUser');
+  const btnResetForm = document.getElementById('btnResetForm');
+
+  contactForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const nomeVal = (document.getElementById('formNome') as HTMLInputElement).value;
+    contactForm.style.display = 'none';
+    formSuccessState?.classList.add('is-visible');
+    if (successUser) successUser.textContent = nomeVal;
+  });
+
+  btnResetForm?.addEventListener('click', () => {
+    contactForm.reset();
+    formSuccessState?.classList.remove('is-visible');
+    contactForm.style.display = 'block';
+  });
+</script>

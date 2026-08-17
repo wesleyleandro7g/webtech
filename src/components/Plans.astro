@@ -1,0 +1,474 @@
+---
+import TechGrid from './TechGrid.astro';
+---
+
+<section id="planos" class="plans-section">
+  <TechGrid type="cross" opacity={0.05} color="var(--color-primary)" animate={true} />
+  <div class="glow-effect" style="top: 12%; right: 4%; width: 380px; height: 380px; opacity: 0.1;"></div>
+
+  <div class="container plans-container">
+    <div class="section-header reveal-on-scroll">
+      <span class="section-index">04 — Planos</span>
+      <h2>Monte o módulo fiscal e comercial da <span class="text-gradient">sua operação</span></h2>
+      <p class="section-desc">Do MEI ao médio porte — o mesmo sistema, profundidade diferente.</p>
+    </div>
+
+    <div class="plans-bento reveal-on-scroll">
+      <article class="plan-card glass-card featured border-neon-secondary">
+        <div class="plan-top">
+            <span class="plan-idx">02 · Recomendado</span>
+          <span class="badge-featured-plan">Mais completo</span>
+        </div>
+        <h3 class="plan-name text-gradient">Fiscal / ADM</h3>
+        <p class="plan-sub">Frente fiscal, retaguarda administrativa e financeiro no mesmo pacote.</p>
+        <ul class="plan-features">
+          <li class="highlight-feature"><span></span>PDV Standard (caixa fiscal)</li>
+          <li class="highlight-feature"><span></span>PDV Simples (caixa administrativo)</li>
+          <li class="highlight-feature"><span></span>Emissão de NF-e + NFC-e</li>
+          <li><span></span>Integração com a SEFAZ</li>
+          <li><span></span>Contas a pagar e a receber</li>
+          <li><span></span>Relatórios fiscais e financeiros</li>
+          <li><span></span>Backup automático + suporte prioritário</li>
+        </ul>
+        <a href="#contato" class="btn-primary plan-btn">Contratar plano</a>
+      </article>
+
+      <article class="plan-card glass-card">
+        <span class="plan-idx">01</span>
+        <h3 class="plan-name">MEI</h3>
+        <p class="plan-sub">Controle simples para quem está começando.</p>
+        <ul class="plan-features">
+          <li><span></span>PDV Simples</li>
+          <li><span></span>Cadastro de produtos e clientes</li>
+          <li><span></span>Contas a pagar</li>
+          <li><span></span>Relatórios financeiros</li>
+          <li><span></span>Backup + suporte padrão</li>
+        </ul>
+        <a href="#contato" class="btn-secondary plan-btn">Solicitar plano</a>
+      </article>
+
+      <article class="plan-card glass-card">
+        <span class="plan-idx">03</span>
+        <h3 class="plan-name">Fiscal</h3>
+        <p class="plan-sub">Emissão robusta para quem precisa de nota no balcão.</p>
+        <ul class="plan-features">
+          <li><span></span>PDV Standard</li>
+          <li><span></span>NF-e + NFC-e</li>
+          <li><span></span>Integração SEFAZ</li>
+          <li><span></span>Relatórios fiscais</li>
+          <li><span></span>Backup + suporte padrão</li>
+        </ul>
+        <a href="#contato" class="btn-secondary plan-btn">Solicitar plano</a>
+      </article>
+    </div>
+
+    <div class="plans-interactive reveal-on-scroll">
+      <div class="dashboard-panel glass-card tech-corners">
+        <TechGrid type="dots" opacity={0.05} color="var(--color-secondary)" />
+        <div class="panel-header">
+          <div class="panel-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="panel-title">Comparador de módulos</div>
+        </div>
+
+        <div class="panel-body">
+          <div class="role-selector" role="tablist" aria-label="Selecionar plano">
+            <button type="button" class="role-tab active" id="tabMei" role="tab" aria-selected="true">MEI</button>
+            <button type="button" class="role-tab" id="tabFiscal" role="tab" aria-selected="false">Fiscal</button>
+            <button type="button" class="role-tab" id="tabFiscalAdm" role="tab" aria-selected="false">Fiscal / ADM</button>
+          </div>
+
+          <div class="perm-settings-container">
+            <div class="perm-row">
+              <div class="perm-info">
+                <span class="perm-title">PDV Simples</span>
+                <span class="perm-desc">Caixa interno, orçamentos e controle manual</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkPdvSimple" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="perm-row">
+              <div class="perm-info">
+                <span class="perm-title">PDV Standard</span>
+                <span class="perm-desc">Caixa homologado para emissão fiscal no balcão</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkPdvStandard" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="perm-row">
+              <div class="perm-info">
+                <span class="perm-title">NF-e / NFC-e</span>
+                <span class="perm-desc">Notas eletrônicas de produto e consumidor</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkNfe" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="perm-row">
+              <div class="perm-info">
+                <span class="perm-title">SEFAZ</span>
+                <span class="perm-desc">Transmissão em tempo real dos dados fiscais</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkSefaz" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="perm-row">
+              <div class="perm-info">
+                <span class="perm-title">Contas a pagar</span>
+                <span class="perm-desc">Despesas, consumo e vencimentos</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkPagar" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="perm-row">
+              <div class="perm-info">
+                <span class="perm-title">Contas a receber</span>
+                <span class="perm-desc">Prazo, cartões, carnês e inadimplência</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkReceber" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="panel-footer-tip">
+            <span>Foco do plano: </span>
+            <strong id="planFocusText">Controle financeiro básico para microempreendedor</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .plans-section {
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .plans-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .section-header { max-width: 720px; }
+
+  .section-header h2 {
+    font-size: clamp(2rem, 4.4vw, 3rem);
+    margin-bottom: 14px;
+  }
+
+  .plans-bento {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 16px;
+  }
+
+  .plan-card {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+    cursor: default;
+    border-radius: 28px;
+  }
+
+  .plan-card.featured {
+    grid-row: 1 / 3;
+    background: linear-gradient(160deg, rgba(0, 185, 213, 0.08) 0%, transparent 50%), var(--color-glass-bg);
+    border-radius: 40px 40px 72px 40px;
+  }
+
+  .plan-card:hover {
+    border-color: rgba(0, 185, 213, 0.4);
+    transform: translateY(-4px);
+  }
+
+  .plan-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .plan-idx {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: var(--color-secondary);
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .featured .plan-idx { margin-bottom: 0; }
+
+  .badge-featured-plan {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #fff;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+  }
+
+  .plan-name {
+    font-size: 1.7rem;
+    margin-bottom: 8px;
+    color: var(--color-heading);
+  }
+
+  .plan-sub {
+    font-size: 0.92rem;
+    margin-bottom: 22px;
+  }
+
+  .plan-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .plan-features li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 0.9rem;
+  }
+
+  .plan-features li span {
+    width: 8px;
+    height: 8px;
+    margin-top: 6px;
+    background: var(--color-secondary);
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(0, 185, 213, 0.45);
+    flex-shrink: 0;
+  }
+
+  .highlight-feature {
+    color: var(--color-heading);
+    font-weight: 600;
+  }
+
+  .plan-btn {
+    margin-top: auto;
+    width: 100%;
+  }
+
+  .plans-interactive {
+    max-width: 820px;
+    width: 100%;
+    margin: 8px auto 0;
+  }
+
+  .dashboard-panel {
+    overflow: hidden;
+    background: var(--color-dash-bg);
+    border-radius: var(--radius-xl);
+  }
+
+  .panel-header {
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .panel-dots { display: flex; gap: 6px; }
+  .panel-dots span { width: 8px; height: 8px; border-radius: 50%; }
+  .panel-dots span:nth-child(1) { background: #EF4444; }
+  .panel-dots span:nth-child(2) { background: #F59E0B; }
+  .panel-dots span:nth-child(3) { background: #10B981; }
+
+  .panel-title {
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--color-text-muted);
+  }
+
+  .panel-body { padding: 22px; }
+
+  .role-selector {
+    display: flex;
+    background: var(--color-btn-sec-bg);
+    padding: 4px;
+    margin-bottom: 22px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+  }
+
+  .role-tab {
+    flex: 1;
+    text-align: center;
+    padding: 10px 8px;
+    min-height: 44px;
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    letter-spacing: 0;
+    text-transform: none;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    background: transparent;
+    border: 0;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+  }
+
+  .role-tab.active {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: #FFFFFF;
+  }
+
+  .perm-settings-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .perm-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .perm-row:last-child { border-bottom: none; padding-bottom: 0; }
+
+  .perm-info { display: flex; flex-direction: column; gap: 4px; max-width: 80%; }
+  .perm-title { font-size: 0.95rem; font-weight: 600; color: var(--color-heading); }
+  .perm-desc { font-size: 0.78rem; color: var(--color-text-muted); }
+
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+  }
+
+  .switch input { opacity: 0; width: 0; height: 0; }
+
+  .slider {
+    position: absolute;
+    inset: 0;
+    background-color: var(--color-dash-switch-bg);
+    transition: background-color 0.3s var(--ease-out);
+    border-radius: 24px;
+  }
+
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: transform 0.3s var(--ease-out);
+    border-radius: 50%;
+  }
+
+  input:checked + .slider { background-color: var(--color-secondary); }
+  input:checked + .slider:before { transform: translateX(20px); }
+
+  .panel-footer-tip {
+    margin-top: 22px;
+    background: var(--color-btn-sec-bg);
+    border: 1px solid var(--color-border);
+    padding: 14px 16px;
+    font-size: 0.86rem;
+    text-align: center;
+    border-radius: var(--radius-md);
+  }
+
+  .panel-footer-tip strong { color: var(--color-secondary); }
+
+  @media (max-width: 991px) {
+    .plans-bento { grid-template-columns: 1fr; }
+    .plan-card.featured {
+      grid-row: auto;
+      border-radius: 28px;
+    }
+  }
+</style>
+
+<script>
+  const tabMei = document.getElementById('tabMei');
+  const tabFiscal = document.getElementById('tabFiscal');
+  const tabFiscalAdm = document.getElementById('tabFiscalAdm');
+
+  const checkPdvSimple = document.getElementById('checkPdvSimple') as HTMLInputElement;
+  const checkPdvStandard = document.getElementById('checkPdvStandard') as HTMLInputElement;
+  const checkNfe = document.getElementById('checkNfe') as HTMLInputElement;
+  const checkSefaz = document.getElementById('checkSefaz') as HTMLInputElement;
+  const checkPagar = document.getElementById('checkPagar') as HTMLInputElement;
+  const checkReceber = document.getElementById('checkReceber') as HTMLInputElement;
+  const planFocusText = document.getElementById('planFocusText');
+
+  const plansData = {
+    mei: {
+      simple: true, standard: false, nfe: false, sefaz: false, pagar: true, receber: false,
+      focus: 'Gestão de vendas internas e controle financeiro essencial para microempreendedores'
+    },
+    fiscal: {
+      simple: false, standard: true, nfe: true, sefaz: true, pagar: false, receber: false,
+      focus: 'Emissão de NFC-e/NF-e integrada à SEFAZ com caixa fiscal no balcão'
+    },
+    fiscalAdm: {
+      simple: true, standard: true, nfe: true, sefaz: true, pagar: true, receber: true,
+      focus: 'Completo: frente fiscal, retaguarda, contas a pagar/receber e múltiplos caixas'
+    }
+  };
+
+  function updatePlanSimulation(plan: 'mei' | 'fiscal' | 'fiscalAdm') {
+    const data = plansData[plan];
+    if (checkPdvSimple) checkPdvSimple.checked = data.simple;
+    if (checkPdvStandard) checkPdvStandard.checked = data.standard;
+    if (checkNfe) checkNfe.checked = data.nfe;
+    if (checkSefaz) checkSefaz.checked = data.sefaz;
+    if (checkPagar) checkPagar.checked = data.pagar;
+    if (checkReceber) checkReceber.checked = data.receber;
+    if (planFocusText) planFocusText.textContent = data.focus;
+  }
+
+  function activate(tab: HTMLElement | null, plan: 'mei' | 'fiscal' | 'fiscalAdm') {
+    document.querySelectorAll('.role-tab').forEach((t) => {
+      t.classList.remove('active');
+      t.setAttribute('aria-selected', 'false');
+    });
+    tab?.classList.add('active');
+    tab?.setAttribute('aria-selected', 'true');
+    updatePlanSimulation(plan);
+  }
+
+  tabMei?.addEventListener('click', () => activate(tabMei, 'mei'));
+  tabFiscal?.addEventListener('click', () => activate(tabFiscal, 'fiscal'));
+  tabFiscalAdm?.addEventListener('click', () => activate(tabFiscalAdm, 'fiscalAdm'));
+  updatePlanSimulation('mei');
+</script>

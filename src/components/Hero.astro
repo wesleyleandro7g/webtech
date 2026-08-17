@@ -1,0 +1,345 @@
+---
+import TechGrid from './TechGrid.astro';
+import HeroStack from './HeroStack';
+
+const tickerItems = [
+  'Automação comercial',
+  'NF-e / NFC-e / NFS-e',
+  'Certificado Digital A1',
+  'Integração SEFAZ',
+  'Hardware sob medida',
+  'PDV fiscal',
+  'Porteirinha · MG',
+  'Suporte técnico',
+];
+---
+
+<section class="hero-section">
+  <TechGrid type="cross" opacity={0.08} color="var(--color-secondary)" animate={true} />
+  <TechGrid type="beams" opacity={0.16} color="var(--color-secondary)" />
+  <div class="glow-effect hero-glow-a"></div>
+  <div class="glow-effect hero-glow-b"></div>
+
+  <div class="container hero-container">
+    <div class="hero-content reveal-on-scroll">
+      <div class="hero-status">
+        <span class="status-live"><i></i> Sistema online</span>
+      </div>
+
+      <h1>
+        Infraestrutura técnica para a sua{" "}
+        <span class="text-gradient">empresa evoluir</span>
+      </h1>
+
+      <p class="hero-description">
+        Automação fiscal e comercial, Certificado Digital A1 e hardware de alta performance — um parceiro de TI para regularizar, acelerar e equipar o seu negócio.
+      </p>
+
+      <div class="hero-ctas">
+        <a
+          href="https://wa.me/5538992130170?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20com%20a%20WebTech%20Tecnologia!"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-whatsapp"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.948h.008c4.368 0 7.927-3.559 7.931-7.928a7.9 7.9 0 0 0-2.332-5.593zM7.994 14.52a6.57 6.57 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.69-4.29c-.2-.1-1.171-.578-1.349-.643-.178-.065-.307-.1-.439.1-.132.197-.508.643-.623.774-.115.13-.23.148-.43.048a5.9 5.9 0 0 1-1.602-1.012 6.2 6.2 0 0 1-1.109-1.397c-.12-.207-.013-.32.088-.42.09-.09.2-.234.3-.35.1-.117.133-.197.2-.33.067-.132.034-.249-.017-.35-.051-.1-.439-1.058-.6-1.23-.158-.387-.343-.377-.49-.377-.113 0-.214.07-.306.182-.132.16-.395.428-.395.948 0 1.02.744 2.01 1.093 2.471.348.462 1.93 2.95 4.67 4.137.653.28 1.162.447 1.558.573.656.208 1.252.179 1.725.108.527-.078 1.17-.478 1.334-.94.164-.462.164-.858.115-.94-.049-.082-.18-.13-.38-.23"/>
+          </svg>
+          <span>Falar no WhatsApp</span>
+        </a>
+        <a href="#planos" class="btn-secondary">
+          <span>Ver módulos</span>
+        </a>
+      </div>
+
+      <dl class="hero-specs">
+        <div>
+          <dt>Clientes</dt>
+          <dd>+500</dd>
+        </div>
+        <div>
+          <dt>Cidades</dt>
+          <dd>15+</dd>
+        </div>
+        <div>
+          <dt>Operação</dt>
+          <dd>5 anos</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="hero-visual reveal-on-scroll">
+      <div class="cad-frame">
+        <span class="orbit-chip chip-a">PDV</span>
+        <span class="orbit-chip chip-b">A1</span>
+        <span class="orbit-chip chip-c">HW</span>
+        <HeroStack client:load />
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      {[...tickerItems, ...tickerItems].map((item) => (
+        <span><i></i>{item}</span>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style is:global>
+  .hero-section {
+    padding-top: 148px;
+    padding-bottom: 0;
+    background:
+      radial-gradient(90% 70% at 12% 8%, rgba(0, 185, 213, 0.08) 0%, transparent 55%),
+      radial-gradient(70% 50% at 88% 20%, rgba(38, 51, 104, 0.28) 0%, transparent 60%);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .hero-glow-a {
+    top: 8%;
+    left: 4%;
+    width: 420px;
+    height: 420px;
+  }
+
+  .hero-glow-b {
+    bottom: 8%;
+    right: 0;
+    width: 520px;
+    height: 520px;
+    opacity: 0.18;
+  }
+
+  .hero-container {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 48px;
+    align-items: center;
+    padding-bottom: 72px;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    z-index: 2;
+    max-width: 640px;
+  }
+
+  .hero-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 12px;
+    margin-bottom: 28px;
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: var(--color-text-muted);
+  }
+
+  .status-live {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-secondary);
+    background: rgba(0, 185, 213, 0.1);
+    border: 1px solid rgba(0, 185, 213, 0.22);
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+  }
+
+  .status-live i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--color-secondary);
+    box-shadow: 0 0 10px var(--color-secondary);
+    animation: livePulse 2.2s ease-in-out infinite;
+  }
+
+  @keyframes livePulse {
+    0%, 100% { opacity: 0.45; transform: scale(0.9); }
+    50% { opacity: 1; transform: scale(1.15); }
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2.6rem, 6vw, 4.4rem);
+    line-height: 0.98;
+    margin-bottom: 22px;
+    font-weight: 800;
+  }
+
+  .hero-description {
+    font-size: 1.08rem;
+    line-height: 1.7;
+    margin-bottom: 32px;
+    max-width: 52ch;
+  }
+
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 36px;
+  }
+
+  .hero-specs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--color-border);
+    padding-top: 22px;
+    gap: 12px;
+  }
+
+  .hero-specs dt {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: var(--color-text-muted);
+    margin-bottom: 4px;
+  }
+
+  .hero-specs dd {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-heading);
+    letter-spacing: -0.03em;
+  }
+
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cad-frame {
+    position: relative;
+    padding: 36px 28px 12px;
+    width: 100%;
+    max-width: 520px;
+  }
+
+  .cad-tag {
+    position: absolute;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: var(--color-secondary);
+    background: rgba(0, 185, 213, 0.12);
+    border: 1px solid rgba(0, 185, 213, 0.22);
+    padding: 5px 12px;
+    border-radius: var(--radius-pill);
+    z-index: 4;
+  }
+
+  .cad-tag-tl { top: 0; left: 28px; }
+  .cad-tag-tr {
+    top: 0;
+    right: 28px;
+    color: var(--color-success);
+    background: rgba(3, 173, 61, 0.12);
+    border-color: rgba(3, 173, 61, 0.25);
+  }
+
+  .orbit-chip {
+    position: absolute;
+    z-index: 3;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: var(--color-heading);
+    background: var(--color-glass-bg);
+    border: 1px solid var(--color-glass-border);
+    padding: 8px 14px;
+    border-radius: var(--radius-pill);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    pointer-events: none;
+  }
+
+  .chip-a { top: 96px; left: -4px; animation: floatChip 6s ease-in-out infinite; }
+  .chip-b { top: 42%; right: -12px; animation: floatChip 7s ease-in-out infinite 0.6s; }
+  .chip-c { bottom: 110px; left: -2px; animation: floatChip 8s ease-in-out infinite 1.1s; }
+
+  @keyframes floatChip {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .hero-ticker {
+    border-top: 1px solid var(--color-border);
+    overflow: hidden;
+    padding: 14px 0;
+    background: rgba(0, 185, 213, 0.04);
+  }
+
+  .ticker-track {
+    display: flex;
+    gap: 36px;
+    width: max-content;
+    animation: ticker 32s linear infinite;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: var(--color-text-muted);
+  }
+
+  .ticker-track span {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+  }
+
+  .ticker-track i {
+    width: 6px;
+    height: 6px;
+    background: var(--color-secondary);
+    display: inline-block;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(0, 185, 213, 0.6);
+  }
+
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  @media (max-width: 991px) {
+    .hero-section { padding-top: 120px; }
+    .hero-container {
+      grid-template-columns: 1fr;
+      gap: 48px;
+      text-align: left;
+    }
+    .hero-content { max-width: none; }
+    .cad-frame {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 36px 8px 8px;
+    }
+    .orbit-chip { display: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ticker-track,
+    .orbit-chip,
+    .status-live i {
+      animation: none !important;
+    }
+  }
+</style>

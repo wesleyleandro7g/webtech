@@ -1,0 +1,294 @@
+---
+// Floating HUD navigation
+---
+
+<header class="main-header">
+  <div class="header-shell">
+    <a href="#" class="logo-link">
+      <img src="/logo-white.webp" alt="WebTech Tecnologia" class="logo-img logo-dark" />
+      <img src="/logo.webp" alt="WebTech Tecnologia" class="logo-img logo-light" />
+    </a>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Principal">
+      <a href="#" class="nav-link"><span class="nav-idx">01</span>Início</a>
+      <a href="#recursos" class="nav-link"><span class="nav-idx">02</span>Serviços</a>
+      <a href="#sobre" class="nav-link"><span class="nav-idx">03</span>Sobre</a>
+      <a href="#planos" class="nav-link"><span class="nav-idx">04</span>Planos</a>
+      <a href="#contato" class="nav-link"><span class="nav-idx">05</span>Contato</a>
+      <a
+        href="https://wa.me/5538992130170?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20com%20a%20WebTech%20Tecnologia!"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-btn-mobile btn-primary"
+      >Solicitar Orçamento</a>
+    </nav>
+
+    <div class="header-right">
+      <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Alternar tema">
+        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </button>
+
+      <a
+        href="https://wa.me/5538992130170?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20com%20a%20WebTech%20Tecnologia!"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-primary header-cta"
+      >
+        Orçamento
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" id="menuToggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<style>
+  .main-header {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    right: 16px;
+    z-index: 1000;
+    pointer-events: none;
+  }
+
+  .header-shell {
+    pointer-events: auto;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 14px 10px 18px;
+    background: var(--color-header-bg, rgba(3, 7, 18, 0.72));
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    transition: background-color var(--transition-smooth), box-shadow var(--transition-smooth);
+  }
+
+  :root {
+    --color-header-bg: rgba(3, 7, 18, 0.72);
+  }
+
+  html[data-theme="light"] {
+    --color-header-bg: rgba(255, 255, 255, 0.82);
+  }
+
+  .main-header.scrolled .header-shell {
+    background: var(--color-header-scrolled-bg, rgba(3, 7, 18, 0.92));
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+  }
+
+  html[data-theme="light"] .main-header {
+    --color-header-scrolled-bg: rgba(255, 255, 255, 0.94);
+  }
+
+  html[data-theme="dark"] .main-header {
+    --color-header-scrolled-bg: rgba(3, 7, 18, 0.92);
+  }
+
+  .logo-link {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .logo-img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .logo-light { display: none; }
+  html[data-theme="light"] .logo-dark { display: none; }
+  html[data-theme="light"] .logo-light { display: block; }
+
+  .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .nav-link {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 10px 12px;
+    font-size: 0.86rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    transition: color var(--transition-fast);
+  }
+
+  .nav-idx {
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--color-secondary);
+    opacity: 0.75;
+  }
+
+  .nav-link:hover {
+    color: var(--color-heading);
+  }
+
+  .nav-btn-mobile {
+    display: none !important;
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header-cta {
+    padding: 10px 20px;
+    min-height: 44px;
+    font-size: 0.85rem;
+  }
+
+  .theme-toggle-btn {
+    background: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+  }
+
+  .theme-toggle-btn:hover {
+    border-color: var(--color-secondary);
+    color: var(--color-secondary);
+  }
+
+  .sun-icon { display: block; }
+  .moon-icon { display: none; }
+  html[data-theme="light"] .sun-icon { display: none; }
+  html[data-theme="light"] .moon-icon { display: block; }
+
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 44px;
+    height: 44px;
+    padding: 13px 10px;
+    background: transparent;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1001;
+  }
+
+  .menu-toggle .bar {
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-heading);
+    transition: transform var(--transition-smooth), opacity var(--transition-smooth);
+  }
+
+  @media (max-width: 991px) {
+    .menu-toggle {
+      display: flex;
+    }
+
+    .header-cta {
+      display: none;
+    }
+
+    .nav-menu {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: min(86vw, 360px);
+      height: 100vh;
+      background: var(--color-bg-alt);
+      border-left: 1px solid var(--color-border);
+      flex-direction: column;
+      justify-content: center;
+      align-items: stretch;
+      gap: 8px;
+      padding: 80px 32px;
+      transition: right 400ms var(--ease-out);
+      z-index: 1000;
+      border-radius: 0;
+    }
+
+    .nav-menu.active {
+      right: 0;
+    }
+
+    .nav-link {
+      font-size: 1.15rem;
+      padding: 12px 0;
+    }
+
+    .nav-btn-mobile {
+      display: inline-flex !important;
+      width: 100%;
+      margin-top: 16px;
+    }
+
+    .menu-toggle.active .bar:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+    .menu-toggle.active .bar:nth-child(2) {
+      opacity: 0;
+    }
+    .menu-toggle.active .bar:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+  }
+</style>
+
+<script>
+  const header = document.querySelector('.main-header');
+  window.addEventListener('scroll', () => {
+    header?.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  const menuToggle = document.getElementById('menuToggle');
+  const navMenu = document.getElementById('navMenu');
+
+  menuToggle?.addEventListener('click', () => {
+    const open = menuToggle.classList.toggle('active');
+    navMenu?.classList.toggle('active');
+    menuToggle.setAttribute('aria-expanded', String(open));
+  });
+
+  document.querySelectorAll('.nav-link').forEach((link) => {
+    link.addEventListener('click', () => {
+      menuToggle?.classList.remove('active');
+      navMenu?.classList.remove('active');
+      menuToggle?.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  const themeToggleBtn = document.getElementById('themeToggleBtn');
+  themeToggleBtn?.addEventListener('click', () => {
+    const htmlEl = document.documentElement;
+    const newTheme = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    htmlEl.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+  });
+</script>

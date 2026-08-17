@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Resources from '../components/Resources.astro';
+import About from '../components/About.astro';
+import Plans from '../components/Plans.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import WhatsAppWidget from '../components/WhatsAppWidget.astro';
+
+// Welcome to WebTech Tecnologia!
+---
+
+<Layout title="WebTech Tecnologia | Automação Comercial, Certificado Digital e TI">
+	<Header />
+	<main>
+		<Hero />
+		<Resources />
+		<About />
+		<Plans />
+		<Contact />
+	</main>
+	<Footer />
+	<WhatsAppWidget />
+</Layout>
+
+<style>
+	main {
+		overflow: hidden;
+		width: 100%;
+	}
+</style>
